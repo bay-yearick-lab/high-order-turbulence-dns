@@ -34,7 +34,7 @@ from scipy.interpolate import CubicSpline
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from render_channel import list_iters, load  # noqa: E402
 
-DATA_DIR = os.environ.get("CHANNEL_DATA_DIR", "/tmp/claude-1000/phdviz/turb/turbulence-data")
+DATA_DIR = os.environ.get("CHANNEL_DATA_DIR", "data/turbulence-data")
 OUT_DIR = os.path.dirname(os.path.abspath(__file__))
 FFMPEG = os.environ.get("FFMPEG", "ffmpeg")
 BG_HEX = "#0B1626"
