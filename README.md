@@ -12,8 +12,6 @@
 
 Yong Yi Bay
 
-*Research code developed at UIUC/NCSA, 2014–2019; released 2026.*
-
 High-order B-spline direct numerical simulation (DNS) of compressible wall-bounded turbulence, stabilized by a boundary-consistent B-spline operator whose strength is selected automatically every time step by generalized cross validation (GCV). The code accompanies Bay et al., Journal of Computational Physics 419 (2020).
 
 ## Overview
